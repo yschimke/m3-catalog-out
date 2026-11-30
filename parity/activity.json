@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-27T07:03:07.829Z",
+  "generatedAt": "2026-11-30T06:19:05.896Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/m3-catalog",
@@ -378,30 +378,6 @@
         "sha": "f2774084cfe49a3c74c3eb76047ab04a1c1c5a44",
         "subject": "chore(deps): update dependency node to v26 (#632)",
         "at": "2026-10-31T16:23:12Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "62a666578c3a2e8adf873cee790c11f5d9f3ebd6",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.74.1 (#631)",
-        "at": "2026-10-29T15:48:19Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "19794bb94a3187832dcc1933305310e12ae0f976",
-        "subject": "chore(deps): update compose-ai-tools to v2.72.0 (#628)",
-        "at": "2026-10-29T12:02:16Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f86566ea3dca1e63f069ec661c55b8270e02cfb5",
-        "subject": "chore(deps): update ci toolchain (#630)",
-        "at": "2026-10-29T12:00:15Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
