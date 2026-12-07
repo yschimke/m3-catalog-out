@@ -1,11 +1,43 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-30T06:17:23.181Z",
+  "generatedAt": "2026-12-07T03:57:19.483Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "f333fac6d99a0eaa0c78f036e18c26a902fa7d5f",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.48.0 (#685)",
+        "at": "2026-12-07T03:54:33Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "10fe4779800c89db494d29a9dc804059806863c3",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.109.1 (#684)",
+        "at": "2026-12-07T03:53:27Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2f3c1d9ab9181632da8b69b28eafc091c0d6ae4a",
+        "subject": "chore(deps): update ci toolchain (#679)",
+        "at": "2026-12-07T03:53:12Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2556f3520fa6174c644f69d7774d948eb9d4fd06",
+        "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.29.0 (#680)",
+        "at": "2026-12-07T03:52:40Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "9962b0b1e32efbf29f05cbddb67585253f602257",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.47.0 (#675)",
@@ -362,22 +394,6 @@
         "sha": "242b1acc2851ee3f2106130a09e4f967329b9fb1",
         "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.28.0 (#635)",
         "at": "2026-11-07T19:35:19Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b593ccd0f8a961dff977fe4a6c1d4681f7e97db7",
-        "subject": "fix(ui-builder): declare the desktop native backend the catalog actually renders on (#633)",
-        "at": "2026-11-04T08:59:14Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f2774084cfe49a3c74c3eb76047ab04a1c1c5a44",
-        "subject": "chore(deps): update dependency node to v26 (#632)",
-        "at": "2026-10-31T16:23:12Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
