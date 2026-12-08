@@ -1067,11 +1067,6 @@
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.CanScrollSamplePreview",
                     "componentId": null,
                     "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.TextFieldWithIconSamplePreview",
-                    "componentId": null,
-                    "group": null
                 }
             ],
             "code": {
@@ -3604,22 +3599,7 @@
                     "group": null
                 },
                 {
-                    "previewId": "androidx.compose.foundation.samples.LazyDslSamplesKt.LazyColumnWithLazyRowsSample",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "androidx.compose.foundation.samples.LazyDslSamplesKt.LazyListCustomScrollUsingLazyLayoutScrollScopeSample",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "androidx.compose.foundation.samples.LazyDslSamplesKt.StickyHeaderGridSample",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "androidx.compose.foundation.samples.LazyLayoutSamplesKt.LazyLayoutPrefetchStateSample",
                     "componentId": null,
                     "group": null
                 },
@@ -3644,22 +3624,7 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.AnimateItemSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.AnimateScrollPageSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.AwaitLongPressOrCancellationSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.BasicLoginFormSamplePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -3670,11 +3635,6 @@
                 },
                 {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.BasicTextFieldTrackedRangeToggleBoldSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.BasicTextFieldUndoSamplePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -3695,16 +3655,6 @@
                 },
                 {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.BorderSampleWithDynamicDataPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.BringPartOfComposableIntoViewSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.CheckoutRegisterFormSamplePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -3739,42 +3689,12 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.CustomPageSizeSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.DateTimeSchedulerFormSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.DecimalInputSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.DisableSelectionSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.DrawBackgroundColorPreview",
                     "componentId": null,
                     "group": null
                 },
                 {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.DrawBackgroundShapedBrushPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.FocusGroupSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.FocusScrollingInLazyRowSamplePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -3859,16 +3779,6 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.LazyColumnSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.LazyRowSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.MatchParentDividerForTextPreview",
                     "componentId": null,
                     "group": null
@@ -3919,16 +3829,6 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.PagerCustomAnimateScrollToPagePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.PagerWithStateSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.PlaceholderBasicTextFieldSamplePreview",
                     "componentId": null,
                     "group": null
@@ -3940,11 +3840,6 @@
                 },
                 {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SameWidthTextBoxesPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.ScrollToPageSamplePreview",
                     "componentId": null,
                     "group": null
                 },
@@ -3969,11 +3864,6 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SelectionSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleAlignByInRowPreview",
                     "componentId": null,
                     "group": null
@@ -3994,11 +3884,6 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleFlowColumn_EqualWidthPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleFlowRowMaxLinesDynamicSeeMorePreview",
                     "componentId": null,
                     "group": null
@@ -4014,47 +3899,12 @@
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleFlowRow_EqualHeightPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleGridPreview",
                     "componentId": null,
                     "group": null
                 },
                 {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleHorizontalPagerSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
                     "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleInteractionSourceSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SimpleVerticalPagerSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SnapFlingBehaviorCustomizedSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SnapFlingBehaviorSimpleSamplePreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SnapFlingBehaviorSnapPositionPreview",
-                    "componentId": null,
-                    "group": null
-                },
-                {
-                    "previewId": "ee.schimke.uisamplescatalog.SamplePreviewsKt.SpecialtyInputsFormSamplePreview",
                     "componentId": null,
                     "group": null
                 },
