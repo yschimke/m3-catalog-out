@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-08T13:15:01.028Z",
+  "generatedAt": "2026-12-08T23:12:27.277Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "b2bcf5e3fd8569eed74afd7066e807327baed545",
+        "subject": "fix(deps): update compose-ai-tools (#683)",
+        "at": "2026-12-08T23:07:55Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "54397b0534304f0834589450114d22a4e3607236",
         "subject": "chore(deps): update kotlin to v2.5.0 (#681)",
@@ -346,14 +354,6 @@
         "sha": "fe1595c69541ffa791c38d3fa287321d622481ce",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.4 (#642)",
         "at": "2026-11-10T02:08:32Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6e0af8964d6dd292d20c8874443394222b60343b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-export-jvm to v3.130.0 (#641)",
-        "at": "2026-11-08T13:42:51Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
