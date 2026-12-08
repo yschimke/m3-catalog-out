@@ -7,9 +7,12 @@
             "canonicalId": "foundation-catalog/ee.schimke.foundationcatalog.FoundationStickerKt.Sticker",
             "componentIds": [
                 "Content/Image",
+                "Layout/Box",
+                "Layout/Column",
                 "Layout/LazyColumn",
                 "Layout/LazyRow",
-                "Layout/LazyVerticalGrid"
+                "Layout/LazyVerticalGrid",
+                "Layout/Row"
             ],
             "symbol": {
                 "jvmOwner": "ee.schimke.foundationcatalog.FoundationStickerKt",
@@ -54,6 +57,36 @@
                     "previewId": "ee.schimke.foundationcatalog.sections.AssetsKt.ImageSticker_Light",
                     "componentId": "Content/Image",
                     "group": "Content"
+                },
+                {
+                    "previewId": "ee.schimke.foundationcatalog.sections.LayoutKt.BoxSticker_Dark",
+                    "componentId": "Layout/Box",
+                    "group": "Layout"
+                },
+                {
+                    "previewId": "ee.schimke.foundationcatalog.sections.LayoutKt.BoxSticker_Light",
+                    "componentId": "Layout/Box",
+                    "group": "Layout"
+                },
+                {
+                    "previewId": "ee.schimke.foundationcatalog.sections.LayoutKt.ColumnSticker_Dark",
+                    "componentId": "Layout/Column",
+                    "group": "Layout"
+                },
+                {
+                    "previewId": "ee.schimke.foundationcatalog.sections.LayoutKt.ColumnSticker_Light",
+                    "componentId": "Layout/Column",
+                    "group": "Layout"
+                },
+                {
+                    "previewId": "ee.schimke.foundationcatalog.sections.LayoutKt.RowSticker_Dark",
+                    "componentId": "Layout/Row",
+                    "group": "Layout"
+                },
+                {
+                    "previewId": "ee.schimke.foundationcatalog.sections.LayoutKt.RowSticker_Light",
+                    "componentId": "Layout/Row",
+                    "group": "Layout"
                 },
                 {
                     "previewId": "ee.schimke.foundationcatalog.sections.LazyListsKt.LazyColumnSticker_Dark",

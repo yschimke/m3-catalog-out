@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":foundation-catalog"
   },
-  "generatedAt": "2026-12-07T06:17:17.053Z",
+  "generatedAt": "2026-12-08T13:14:13.932Z",
   "mappings": [
     {
       "componentId": "Content/Image",
@@ -41,31 +41,88 @@
     {
       "componentId": "Layout/Box",
       "figmaLayerName": "Layout/Box",
-      "componentName": "BoxSticker",
-      "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/sections/Layout.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/FoundationSticker.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "BoxSticker",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.foundationcatalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/layout-box.svg"
     },
     {
       "componentId": "Layout/Column",
       "figmaLayerName": "Layout/Column",
-      "componentName": "ColumnSticker",
-      "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/sections/Layout.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/FoundationSticker.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "ColumnSticker",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.foundationcatalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/layout-column.svg"
     },
     {
       "componentId": "Layout/Row",
       "figmaLayerName": "Layout/Row",
-      "componentName": "RowSticker",
-      "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/sections/Layout.kt",
+      "componentName": "Sticker",
+      "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/FoundationSticker.kt",
       "label": "Compose",
-      "confidence": "preview-fallback",
+      "confidence": "HIGH",
       "previewName": "RowSticker",
+      "codeSnippet": "Sticker(\n    content = { },\n)",
+      "imports": [
+        "import ee.schimke.foundationcatalog.Sticker"
+      ],
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "typeFqn": "kotlin.Function0",
+          "hasDefault": false,
+          "composableSlot": true,
+          "composableSlotReceiver": null,
+          "nullable": false,
+          "noArgConstructible": false,
+          "noArgFactory": null,
+          "scopeDslReceiver": null,
+          "lambdaReturnTypeFqn": "kotlin.Unit"
+        }
+      ],
       "figmaSvg": "figma/layout-row.svg"
     },
     {
@@ -74,7 +131,7 @@
       "componentName": "Sticker",
       "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/FoundationSticker.kt",
       "label": "Compose",
-      "confidence": "LOW",
+      "confidence": "HIGH",
       "previewName": "LazyColumnSticker",
       "codeSnippet": "Sticker(\n    content = { },\n)",
       "imports": [
@@ -103,7 +160,7 @@
       "componentName": "Sticker",
       "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/FoundationSticker.kt",
       "label": "Compose",
-      "confidence": "LOW",
+      "confidence": "HIGH",
       "previewName": "LazyRowSticker",
       "codeSnippet": "Sticker(\n    content = { },\n)",
       "imports": [
@@ -132,7 +189,7 @@
       "componentName": "Sticker",
       "source": "https://github.com/yschimke/m3-catalog/blob/main/foundation-catalog/src/main/kotlin/ee/schimke/foundationcatalog/FoundationSticker.kt",
       "label": "Compose",
-      "confidence": "LOW",
+      "confidence": "HIGH",
       "previewName": "LazyVerticalGridSticker",
       "codeSnippet": "Sticker(\n    content = { },\n)",
       "imports": [
