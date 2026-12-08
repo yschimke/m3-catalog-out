@@ -11,7 +11,7 @@
     "record": {
         "file": "components.json",
         "schemaVersion": 2,
-        "components": 168
+        "components": 151
     },
     "statusSemantics": {
         "platform": "mobile",
@@ -77,52 +77,8 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/app-bar-column": {
-                "record": "samples-catalog/androidx.compose.material3.AppBarColumnKt.AppBarColumn",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/bottom-app-bar": {
                 "record": "samples-catalog/androidx.compose.material3.AppBarKt.BottomAppBar",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/center-aligned-top-app-bar": {
-                "record": "samples-catalog/androidx.compose.material3.AppBarKt.CenterAlignedTopAppBar",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -319,52 +275,8 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/badge": {
-                "record": "samples-catalog/androidx.compose.material3.BadgeKt.Badge",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/badged-box": {
                 "record": "samples-catalog/androidx.compose.material3.BadgeKt.BadgedBox",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/drag-handle": {
-                "record": "samples-catalog/androidx.compose.material3.BottomSheetDefaults.DragHandle",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -409,28 +321,6 @@
             },
             "m3-samples/bottom-sheet-scaffold": {
                 "record": "samples-catalog/androidx.compose.material3.BottomSheetScaffoldKt.BottomSheetScaffold",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/overflow-indicator": {
-                "record": "samples-catalog/androidx.compose.material3.ButtonGroupDefaults.OverflowIndicator",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -891,28 +781,6 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/vertical-drag-handle": {
-                "record": "samples-catalog/androidx.compose.material3.DragHandleKt.VerticalDragHandle",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/exposed-dropdown-menu": {
                 "record": "samples-catalog/androidx.compose.material3.ExposedDropdownMenuBoxScope.ExposedDropdownMenu",
                 "catalogId": null,
@@ -1001,52 +869,8 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/floating-action-button": {
-                "record": "samples-catalog/androidx.compose.material3.FloatingActionButtonKt.FloatingActionButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/large-extended-floating-action-button": {
                 "record": "samples-catalog/androidx.compose.material3.FloatingActionButtonKt.LargeExtendedFloatingActionButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/large-floating-action-button": {
-                "record": "samples-catalog/androidx.compose.material3.FloatingActionButtonKt.LargeFloatingActionButton",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -1113,28 +937,6 @@
             },
             "m3-samples/small-extended-floating-action-button": {
                 "record": "samples-catalog/androidx.compose.material3.FloatingActionButtonKt.SmallExtendedFloatingActionButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/small-floating-action-button": {
-                "record": "samples-catalog/androidx.compose.material3.FloatingActionButtonKt.SmallFloatingActionButton",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -2387,50 +2189,6 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/snackbar": {
-                "record": "samples-catalog/androidx.compose.material3.SnackbarKt.Snackbar",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/elevated-leading-button": {
-                "record": "samples-catalog/androidx.compose.material3.SplitButtonDefaults.ElevatedLeadingButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/elevated-trailing-button": {
                 "record": "samples-catalog/androidx.compose.material3.SplitButtonDefaults.ElevatedTrailingButton",
                 "catalogId": null,
@@ -2475,52 +2233,8 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/outlined-leading-button": {
-                "record": "samples-catalog/androidx.compose.material3.SplitButtonDefaults.OutlinedLeadingButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/outlined-trailing-button": {
                 "record": "samples-catalog/androidx.compose.material3.SplitButtonDefaults.OutlinedTrailingButton",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/tonal-leading-button": {
-                "record": "samples-catalog/androidx.compose.material3.SplitButtonDefaults.TonalLeadingButton",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -3355,28 +3069,6 @@
                 "shelfRole": null,
                 "exportProjection": null
             },
-            "m3-samples/supporting-pane-content": {
-                "record": "samples-catalog/androidx.compose.material3.adaptive.samples.ThreePaneScaffoldSampleKt.SupportingPaneContent",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
             "m3-samples/indicator": {
                 "record": "samples-catalog/androidx.compose.material3.pulltorefresh.PullToRefreshDefaults.Indicator",
                 "catalogId": null,
@@ -3423,50 +3115,6 @@
             },
             "m3-samples/pull-to-refresh-box": {
                 "record": "samples-catalog/androidx.compose.material3.pulltorefresh.PullToRefreshKt.PullToRefreshBox",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/leading-content": {
-                "record": "samples-catalog/androidx.compose.material3.samples.FloatingToolbarSamplesKt.LeadingContent",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/trailing-content": {
-                "record": "samples-catalog/androidx.compose.material3.samples.FloatingToolbarSamplesKt.TrailingContent",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -3555,28 +3203,6 @@
             },
             "m3-samples/sample-search-results": {
                 "record": "samples-catalog/androidx.compose.material3.samples.SearchBarSamplesKt.SampleSearchResults",
-                "catalogId": null,
-                "displayName": null,
-                "canvas": null,
-                "canvasMapping": null,
-                "unrolled": null,
-                "nativeOnly": false,
-                "traits": [],
-                "slots": {},
-                "stateCallbacks": {},
-                "starter": {},
-                "variantProperty": null,
-                "variants": {},
-                "excluded": null,
-                "propertyCapabilities": null,
-                "slotCapabilities": null,
-                "modifierCapabilities": null,
-                "insertContent": null,
-                "shelfRole": null,
-                "exportProjection": null
-            },
-            "m3-samples/sample-trailing-icon": {
-                "record": "samples-catalog/androidx.compose.material3.samples.SearchBarSamplesKt.SampleTrailingIcon",
                 "catalogId": null,
                 "displayName": null,
                 "canvas": null,
@@ -3694,17 +3320,7 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/app-bar-column",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/bottom-app-bar",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/center-aligned-top-app-bar",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -3749,17 +3365,7 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/badge",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/badged-box",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/drag-handle",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -3770,11 +3376,6 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "m3-samples/bottom-sheet-scaffold",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/overflow-indicator",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -3879,11 +3480,6 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/vertical-drag-handle",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/exposed-dropdown-menu",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
@@ -3904,17 +3500,7 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/floating-action-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/large-extended-floating-action-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/large-floating-action-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -3930,11 +3516,6 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "m3-samples/small-extended-floating-action-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/small-floating-action-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -4219,16 +3800,6 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/snackbar",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/elevated-leading-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/elevated-trailing-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
@@ -4239,17 +3810,7 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/outlined-leading-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/outlined-trailing-button",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/tonal-leading-button",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -4439,11 +4000,6 @@
         },
         {
             "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/supporting-pane-content",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
             "subject": "m3-samples/indicator",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
@@ -4455,16 +4011,6 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "m3-samples/pull-to-refresh-box",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/leading-content",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/trailing-content",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {
@@ -4485,11 +4031,6 @@
         {
             "code": "component.canvas.unclaimed",
             "subject": "m3-samples/sample-search-results",
-            "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
-        },
-        {
-            "code": "component.canvas.unclaimed",
-            "subject": "m3-samples/sample-trailing-icon",
             "message": "no canvas adapter claimed, so it draws as a placeholder. That is the honest default and needs no fixing; it is reported so a shelf drawn entirely in placeholders is visible rather than mysterious."
         },
         {

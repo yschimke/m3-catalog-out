@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-07T06:20:03.378Z",
+  "generatedAt": "2026-12-08T13:16:24.709Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/m3-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "54397b0534304f0834589450114d22a4e3607236",
+        "subject": "chore(deps): update kotlin to v2.5.0 (#681)",
+        "at": "2026-12-08T13:11:10Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b67cdb192c29ad9a2825ccefa7af90c8fbf06428",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.109.2 (#686)",
+        "at": "2026-12-08T13:09:18Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "f333fac6d99a0eaa0c78f036e18c26a902fa7d5f",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.48.0 (#685)",
@@ -338,62 +354,6 @@
         "sha": "6e0af8964d6dd292d20c8874443394222b60343b",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-export-jvm to v3.130.0 (#641)",
         "at": "2026-11-08T13:42:51Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "38ab97249ffcc60c6ae0af0ad3370105a49114e8",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.42.0 (#640)",
-        "at": "2026-11-08T05:30:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5239dcaea0c0cef53a1bfdcfef0299937037c77c",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.3 (#639)",
-        "at": "2026-11-08T00:53:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fc3ee60e8c2067ef0cf43c5be0f94fd048a0725b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.41.0 (#638)",
-        "at": "2026-11-07T21:27:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "05fcdc936692266e6efb6799b6e6ac339ea93674",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.89.0 (#637)",
-        "at": "2026-11-07T21:27:15Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6824dad210155678250c2aa01f4f4ffe47eb8cf0",
-        "subject": "fix(deps): update compose-ai-tools (#636)",
-        "at": "2026-11-07T19:38:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "92df48effa4b3816bc311ccae1f3ac295def6c10",
-        "subject": "chore(deps): update ci toolchain (#634)",
-        "at": "2026-11-07T19:35:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "242b1acc2851ee3f2106130a09e4f967329b9fb1",
-        "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.28.0 (#635)",
-        "at": "2026-11-07T19:35:19Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
