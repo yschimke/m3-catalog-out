@@ -1,10 +1,10 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "9962b0b1e32efbf29f05cbddb67585253f602257",
+  "sourceCommit": "b2bcf5e3fd8569eed74afd7066e807327baed545",
   "direction": "design-led",
   "status": "warn",
   "blocked": false,
-  "cacheKey": "744be3541752b19a0f491418a1990cefb2887e46c89af32ebbb1614e4dedd841",
+  "cacheKey": "3f6674f6dc90cda6f9ba756032c0839f51699bc7c701769b64f263b88238102c",
   "entries": [
     {
       "code": "catalog/src/main/kotlin/ee/schimke/m3catalog/sections/Badges.kt#NumberBadge",
