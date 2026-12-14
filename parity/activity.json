@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-08T23:12:27.277Z",
+  "generatedAt": "2026-12-14T06:20:56.716Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/m3-catalog",
@@ -322,38 +322,6 @@
         "sha": "28afc82359cb0c58c13eb7a6d730f21589ac49ff",
         "subject": "chore(deps): update actions/setup-java action to v6.3.0 (#647)",
         "at": "2026-11-14T06:24:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "88f76e04a1249efe71d9c6ae4e31e3bdf276540b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.43.0 (#646)",
-        "at": "2026-11-12T12:43:51Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5ec62695a85fcceb60ec1dc7ebbc2422eaef1097",
-        "subject": "chore(deps): update ci toolchain (#643)",
-        "at": "2026-11-12T12:43:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "36652be232fb5b1b68b13692796297c56cb3184d",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.90.1 (#645)",
-        "at": "2026-11-12T12:42:17Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fe1595c69541ffa791c38d3fa287321d622481ce",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.4 (#642)",
-        "at": "2026-11-10T02:08:32Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
