@@ -56,7 +56,7 @@ customising the live render are two ends of one workflow.
 | Library | `org.jetbrains.compose.material3:material3` |
 | Renderer | compose-preview 2.109.2 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-08 |
+| Generated | 2026-12-16 |
 
 ## Components by group
 
