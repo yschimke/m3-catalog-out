@@ -75903,7 +75903,7 @@
                           "lineHeightPercentFontSize": 142.85714721679688,
                           "lineHeightUnit": "PIXELS"
                         },
-                        "layoutVersion": 5,
+                        "layoutVersion": 4,
                         "effects": [],
                         "interactions": [],
                         "complexStrokeProperties": {
@@ -75936,13 +75936,13 @@
                     "absoluteBoundingBox": {
                       "x": 874,
                       "y": 1181.0001220703125,
-                      "width": 95,
+                      "width": 66,
                       "height": 40
                     },
                     "absoluteRenderBounds": {
                       "x": 874,
                       "y": 1181.0001220703125,
-                      "width": 95,
+                      "width": 66,
                       "height": 40
                     },
                     "constraints": {
@@ -75982,13 +75982,13 @@
                 "absoluteBoundingBox": {
                   "x": 874,
                   "y": 1181.0001220703125,
-                  "width": 95,
+                  "width": 66,
                   "height": 40
                 },
                 "absoluteRenderBounds": {
                   "x": 874,
                   "y": 1181.0001220703125,
-                  "width": 95,
+                  "width": 66,
                   "height": 40
                 },
                 "constraints": {
@@ -76033,7 +76033,7 @@
             "absoluteRenderBounds": {
               "x": 874,
               "y": 1177.0001220703125,
-              "width": 95,
+              "width": 66,
               "height": 48
             },
             "constraints": {

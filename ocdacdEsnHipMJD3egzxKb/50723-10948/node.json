@@ -613,7 +613,9 @@
               {
                 "id": "50723:10962",
                 "overriddenFields": [
-                  "name"
+                  "height",
+                  "name",
+                  "width"
                 ]
               },
               {
@@ -859,7 +861,7 @@
                           "lineHeightPercentFontSize": 142.85714721679688,
                           "lineHeightUnit": "PIXELS"
                         },
-                        "layoutVersion": 5,
+                        "layoutVersion": 4,
                         "effects": [],
                         "interactions": [],
                         "complexStrokeProperties": {
@@ -892,13 +894,13 @@
                     "absoluteBoundingBox": {
                       "x": 176,
                       "y": 721.0001220703125,
-                      "width": 95,
+                      "width": 85,
                       "height": 40
                     },
                     "absoluteRenderBounds": {
                       "x": 176,
                       "y": 721.0001220703125,
-                      "width": 95,
+                      "width": 85,
                       "height": 40
                     },
                     "constraints": {
@@ -938,13 +940,13 @@
                 "absoluteBoundingBox": {
                   "x": 176,
                   "y": 721.0001220703125,
-                  "width": 95,
+                  "width": 85,
                   "height": 40
                 },
                 "absoluteRenderBounds": {
                   "x": 176,
                   "y": 721.0001220703125,
-                  "width": 95,
+                  "width": 85,
                   "height": 40
                 },
                 "constraints": {
@@ -983,13 +985,13 @@
             "absoluteBoundingBox": {
               "x": 176,
               "y": 717.0001220703125,
-              "width": 95,
+              "width": 85,
               "height": 48
             },
             "absoluteRenderBounds": {
               "x": 176,
               "y": 717.0001220703125,
-              "width": 95,
+              "width": 85,
               "height": 48
             },
             "constraints": {
@@ -1080,7 +1082,9 @@
               {
                 "id": "50723:10963",
                 "overriddenFields": [
-                  "name"
+                  "height",
+                  "name",
+                  "width"
                 ]
               },
               {
@@ -1326,7 +1330,7 @@
                           "lineHeightPercentFontSize": 142.85714721679688,
                           "lineHeightUnit": "PIXELS"
                         },
-                        "layoutVersion": 5,
+                        "layoutVersion": 4,
                         "effects": [],
                         "interactions": [],
                         "complexStrokeProperties": {
@@ -1359,13 +1363,13 @@
                     "absoluteBoundingBox": {
                       "x": 269,
                       "y": 721.0001220703125,
-                      "width": 95,
+                      "width": 85,
                       "height": 40
                     },
                     "absoluteRenderBounds": {
                       "x": 269,
                       "y": 721.0001220703125,
-                      "width": 95,
+                      "width": 85,
                       "height": 40
                     },
                     "constraints": {
@@ -1405,13 +1409,13 @@
                 "absoluteBoundingBox": {
                   "x": 269,
                   "y": 721.0001220703125,
-                  "width": 95,
+                  "width": 85,
                   "height": 40
                 },
                 "absoluteRenderBounds": {
                   "x": 269,
                   "y": 721.0001220703125,
-                  "width": 95,
+                  "width": 85,
                   "height": 40
                 },
                 "constraints": {
@@ -1450,13 +1454,13 @@
             "absoluteBoundingBox": {
               "x": 269,
               "y": 717.0001220703125,
-              "width": 95,
+              "width": 85,
               "height": 48
             },
             "absoluteRenderBounds": {
               "x": 269,
               "y": 717.0001220703125,
-              "width": 95,
+              "width": 85,
               "height": 48
             },
             "constraints": {

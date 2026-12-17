@@ -12137,13 +12137,13 @@
                         "absoluteBoundingBox": {
                           "x": 1533,
                           "y": 1115,
-                          "width": 96,
+                          "width": 116,
                           "height": 80
                         },
                         "absoluteRenderBounds": {
                           "x": 1533,
                           "y": 1115,
-                          "width": 96,
+                          "width": 116,
                           "height": 80
                         },
                         "constraints": {
@@ -12645,13 +12645,13 @@
                         "absoluteBoundingBox": {
                           "x": 1673,
                           "y": 1115,
-                          "width": 96,
+                          "width": 116,
                           "height": 80
                         },
                         "absoluteRenderBounds": {
                           "x": 1673,
                           "y": 1115,
-                          "width": 96,
+                          "width": 116,
                           "height": 80
                         },
                         "constraints": {

@@ -13,6 +13,13 @@
             "localID": -1
           }
         },
+        "slotSettings": {
+          "stretchChildOnInsert": false,
+          "displayEmptyByDefault": false,
+          "minChildren": null,
+          "maxChildren": null,
+          "allowPreferredValuesOnly": false
+        },
         "preferredValues": [
           {
             "type": "COMPONENT_SET",

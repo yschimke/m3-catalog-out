@@ -1,7 +1,7 @@
 <svg width="108" height="354" viewBox="0 0 108 354" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_58008_10912)">
 <path d="M8 169C6.89543 169 6 168.105 6 167L6 28C6 12.536 18.536 0 34 0H74C89.464 0 102 12.536 102 28L102 167C102 168.105 101.105 169 100 169H8Z" fill="#E8DEF8"/>
-<circle cx="54" cy="6" r="2" transform="rotate(-90 54 6)" fill="#4A4459"/>
+<circle cx="54" cy="6" r="2" fill="#4A4459"/>
 </g>
 <rect y="179" width="4" height="108" rx="2" transform="rotate(-90 0 179)" fill="#6750A4"/>
 <g clip-path="url(#clip1_58008_10912)">

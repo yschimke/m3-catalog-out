@@ -1,11 +1,11 @@
 <svg width="120" height="354" viewBox="0 0 120 354" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_58008_10877)">
 <path d="M60 170C58.8954 170 58 169.105 58 168L58 16C58 7.16344 65.1634 0 74 0H98C106.837 0 114 7.16345 114 16V168C114 169.105 113.105 170 112 170H60Z" fill="#E8DEF8"/>
-<circle cx="86" cy="6" r="2" transform="rotate(-90 86 6)" fill="#4A4459"/>
+<circle cx="86" cy="6" r="2" fill="#4A4459"/>
 </g>
 <g clip-path="url(#clip1_58008_10877)">
 <rect x="52" y="178" width="2" height="68" rx="1" transform="rotate(-90 52 178)" fill="#6750A4"/>
-<rect x="52" y="178" width="2" height="68" rx="1" transform="rotate(-90 52 178)" fill="white" fill-opacity="0.1"/>
+<rect x="52" y="176" width="68" height="2" rx="1" fill="white" fill-opacity="0.1"/>
 </g>
 <g clip-path="url(#clip2_58008_10877)">
 <path d="M74 354C65.1634 354 58 346.837 58 338L58 186C58 184.895 58.8954 184 60 184H112C113.105 184 114 184.895 114 186V338C114 346.837 106.837 354 98 354H74Z" fill="#6750A4"/>
