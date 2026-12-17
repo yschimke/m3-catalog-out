@@ -1183,7 +1183,8 @@
                 "exportProjection": null
             }
         },
-        "designTokens": null
+        "designTokens": null,
+        "remoteJson": null
     },
     "diagnostics": [
         {

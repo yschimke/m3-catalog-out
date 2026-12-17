@@ -92,14 +92,7 @@
       "sourceModule": ":foundation-catalog",
       "bodyLine": 44,
       "sourceDirectory": "foundation-catalog",
-      "sourceFunction": "BoxSticker",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "BoxSticker"
     },
     {
       "componentId": "Layout/Column",
@@ -141,14 +134,7 @@
       "sourceModule": ":foundation-catalog",
       "bodyLine": 58,
       "sourceDirectory": "foundation-catalog",
-      "sourceFunction": "ColumnSticker",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "ColumnSticker"
     },
     {
       "componentId": "Layout/Row",
@@ -190,14 +176,7 @@
       "sourceModule": ":foundation-catalog",
       "bodyLine": 77,
       "sourceDirectory": "foundation-catalog",
-      "sourceFunction": "RowSticker",
-      "parameters": [
-        {
-          "name": "content",
-          "type": "() -> Unit",
-          "composableSlot": true
-        }
-      ]
+      "sourceFunction": "RowSticker"
     },
     {
       "componentId": "Layout/LazyColumn",
@@ -352,8 +331,8 @@
     "org.jetbrains.compose.material3:material3",
     "org.jetbrains.compose.material3.adaptive:adaptive-layout"
   ],
-  "renderer": "compose-preview 2.109.2",
-  "generatedAt": "2026-12-16T13:11:18.446Z",
+  "renderer": "compose-preview 2.112.0",
+  "generatedAt": "2026-12-17T01:55:08.095Z",
   "display": {
     "hero": "BoxSticker"
   },
