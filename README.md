@@ -44,9 +44,9 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **59** |
 | Components with a11y greenlines | **39** |
 | Library | `org.jetbrains.compose.material3:material3`<br>`org.jetbrains.compose.material:material-icons-extended`<br>`org.jetbrains.compose.material3:material3-adaptive-navigation-suite`<br>`org.jetbrains.compose.material3.adaptive:adaptive-layout`<br>`org.jetbrains.compose.material3.adaptive:adaptive-navigation` |
-| Renderer | compose-preview 2.70.5 |
+| Renderer | compose-preview 2.113.2 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-10-23 |
+| Generated | 2026-12-18 |
 
 ## Components by group
 
