@@ -331,8 +331,8 @@
     "org.jetbrains.compose.material3:material3",
     "org.jetbrains.compose.material3.adaptive:adaptive-layout"
   ],
-  "renderer": "compose-preview 2.113.0",
-  "generatedAt": "2026-12-17T21:59:55.525Z",
+  "renderer": "compose-preview 2.113.2",
+  "generatedAt": "2026-12-18T08:28:06.996Z",
   "display": {
     "hero": "BoxSticker"
   },
