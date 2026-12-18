@@ -12170,8 +12170,8 @@
   "library": [
     "org.jetbrains.compose.foundation:foundation"
   ],
-  "renderer": "compose-preview 2.113.0",
-  "generatedAt": "2026-12-17T22:00:41.654Z",
+  "renderer": "compose-preview 2.113.2",
+  "generatedAt": "2026-12-18T08:29:26.223Z",
   "display": {
     "role": "samples"
   },
