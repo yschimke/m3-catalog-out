@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-18T08:28:22.695Z",
+  "generatedAt": "2026-12-21T06:14:53.289Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/m3-catalog",
@@ -202,70 +202,6 @@
         "sha": "b2805af61aef45ff6bc4f4d4d16bb6bd8a95052c",
         "subject": "chore(deps): update amannn/action-semantic-pull-request action to v6.1.3 (#667)",
         "at": "2026-11-22T12:31:33Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6ca04df48d3e9c768e516ca01ec2d2512817b79b",
-        "subject": "fix(deps): update compose-ai-tools (#666)",
-        "at": "2026-11-20T17:54:15Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b51422c5ce3dd63934e046da813c31d57f4b93d2",
-        "subject": "chore(deps): update ci toolchain (#664)",
-        "at": "2026-11-20T17:53:55Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "296c6ce068f03cd3dbf32e05d78240632b67cce9",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.101.1 (#665)",
-        "at": "2026-11-20T17:52:58Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8ba8d65569e19345fd09b04a022bb85e061ce084",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-contracts-bom to v3.44.0 (#663)",
-        "at": "2026-11-19T14:17:54Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9dc29a0998d90acc287c7f3abc7091ed76216f0e",
-        "subject": "fix(deps): update compose-ai-tools (#660)",
-        "at": "2026-11-19T14:17:40Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "87537371f169066fb737f7f9586102100b28f773",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.101.0 (#662)",
-        "at": "2026-11-19T04:29:43Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1d30a70ea702b830c41a2c4ff1492b01f440899b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.99.3 (#661)",
-        "at": "2026-11-18T19:05:33Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5db602b0c660b34cb172a6f58fe0bbd2eaa499b3",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-ai-tools-bom to v2.98.1 (#659)",
-        "at": "2026-11-18T08:29:49Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
