@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":catalog"
   },
-  "generatedAt": "2026-12-18T08:37:45.332Z",
+  "generatedAt": "2026-12-21T06:23:44.972Z",
   "mappings": [
     {
       "componentId": "Badge/Number",
