@@ -6,7 +6,7 @@
     "org.jetbrains.compose.material3:material3",
     "org.jetbrains.compose.material3:material3-adaptive-navigation-suite"
   ],
-  "renderer": "typed-catalog m3-typed-pilot-280ec4d48c34",
+  "renderer": "typed-catalog m3-typed-pilot-7d592c4b4bcf",
   "components": [
     {
       "componentId": "m3-catalog-typed-pilot/button",
@@ -503,7 +503,7 @@
   "uiBuilderFile": "ui-builder.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "m3-typed-pilot-280ec4d48c34",
+    "runtimeId": "m3-typed-pilot-7d592c4b4bcf",
     "protocolVersion": 2,
     "integritySha256": "3be8be74ab023677f1df85807be936c77a2f203663f8ab4c03c4522a194a4c1c"
   }
