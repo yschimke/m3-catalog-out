@@ -4,7 +4,7 @@
   "direction": "design-led",
   "status": "warn",
   "blocked": false,
-  "cacheKey": "4a0895320b18a3bffc2bc1839dbf0f3bb417072fd34afe360cf64969ec7c8292",
+  "cacheKey": "3f71f13573b3eb3959625a94fe35bb477ddcda0858136125ba30fab36cd823df",
   "entries": [
     {
       "code": "catalog/src/main/kotlin/ee/schimke/m3catalog/sections/Badges.kt#NumberBadge",
