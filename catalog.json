@@ -680441,7 +680441,7 @@
     "org.jetbrains.compose.material3.adaptive:adaptive-navigation"
   ],
   "renderer": "compose-preview 2.113.2",
-  "generatedAt": "2026-12-21T06:23:14.076Z",
+  "generatedAt": "2026-12-28T06:26:01.057Z",
   "display": {
     "hero": "DatePicker/Modal"
   },
@@ -680462,7 +680462,7 @@
   "uiBuilderGuidelinesFile": "ui-builder.guidelines.json",
   "uiBuilderRuntime": {
     "path": "ui-builder/runtime.zip",
-    "runtimeId": "m3-catalog-p2-280ec4d48c34",
+    "runtimeId": "m3-catalog-p2-7d592c4b4bcf",
     "protocolVersion": 2,
     "integritySha256": "485ae98a6d0c0bf9d95dbdb4515546c7b5ce245d9a5e6c6523a9cf7fd60add9a"
   },
